@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="main">
+    <div class="container">
+      <h1>Weather App</h1>
+
+      <!-- Search Form -->
+      <form>
+        <input 
+          type="text" 
+          class="search" 
+          placeholder="Enter city name"
+          required
+        >
+        <button class="btn" type="submit">Submit</button>
+        <p class="error"></p>
+      </form>
+
+      <!-- Weather Details (hidden initially via CSS) -->
+      <section>
+        <div class="container">
+
+          <div class="icon">
+            <img src="" alt="Weather Icon" class="weather-icon">
+          </div>
+
+          <div class="location">
+            <div class="city"></div>
+            <div class="date"></div>
+          </div>
+
+          <div class="current">
+            <div class="temp"></div>
+            <div class="weather"></div>
+            <div class="temp-range"></div>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
